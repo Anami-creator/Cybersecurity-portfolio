@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cybersecurity portfolio of Ahmed Anami Abdullahi, featuring security audit coursework and practical Linux and Kali Linux exercises.">
+<title>Ahmed Anami Abdullahi | Cybersecurity Portfolio</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10243a;--text:#eaf2fb;--muted:#a7b7c9;--teal:#35d0bd;--line:rgba(255,255,255,.10);--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(7,17,31,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--teal)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--teal)}
+.hero{padding:100px 0 84px;background:radial-gradient(ellipse at 80% 15%,rgba(53,208,189,.14),transparent 35%),linear-gradient(140deg,#07111f,#0b1d30)}
+.eyebrow{color:var(--teal);text-transform:uppercase;letter-spacing:.18em;font-weight:700;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.08;letter-spacing:-.04em;margin:18px 0;max-width:850px}
+.hero p{max-width:700px;color:var(--muted);font-size:1.12rem}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 19px;border-radius:8px;font-weight:700;border:1px solid var(--teal);display:inline-block}.btn.primary{background:var(--teal);color:#05202a}.btn.secondary{color:var(--text);border-color:var(--line)}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:.92rem}.meta b{color:var(--text);font-weight:600}
+section{padding:78px 0;border-top:1px solid var(--line)}.section-kicker{color:var(--teal);font-size:.78rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.2;margin:10px 0 24px;letter-spacing:-.025em}
+.lead{color:var(--muted);max-width:780px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.card{background:linear-gradient(145deg,var(--panel),#0a1727);border:1px solid var(--line);border-radius:14px;padding:25px}
+.card h3{margin:0 0 10px;font-size:1.12rem}.card p,.card li{color:var(--muted)}.card ul{padding-left:20px;margin-bottom:0}
+.tag{display:inline-block;border:1px solid rgba(53,208,189,.3);color:var(--teal);border-radius:100px;padding:4px 10px;font-size:.75rem;margin:0 6px 7px 0}
+.project{border:1px solid rgba(53,208,189,.28);background:linear-gradient(145deg,#10263a,#0b1a2a);border-radius:16px;padding:30px;margin-top:28px}
+.project-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}.project h3{font-size:1.55rem;margin:6px 0}.score{border:1px solid rgba(255,190,90,.45);color:#ffd18b;padding:8px 13px;border-radius:8px;font-weight:800;white-space:nowrap}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:18px}.project-grid h4{margin:8px 0;color:var(--teal)}.project-grid p,.project-grid li{color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.skill{background:var(--panel2);border:1px solid var(--line);padding:8px 12px;border-radius:8px;color:#d7e5f2;font-size:.9rem}
+.timeline{border-left:2px solid rgba(53,208,189,.45);padding-left:22px;margin:25px 0}.timeline-item{margin:0 0 24px;position:relative}.timeline-item:before{content:"";position:absolute;left:-29px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--teal)}.timeline-item h3{margin:0}.timeline-item p{color:var(--muted);margin:5px 0}
+.contact{background:linear-gradient(135deg,#0e2639,#0a1727);border:1px solid var(--line);padding:30px;border-radius:16px;margin-top:25px}.contact a{color:var(--teal);overflow-wrap:anywhere}
+footer{padding:30px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:72px 0 60px}.grid,.project-grid{grid-template-columns:1fr}section{padding:58px 0}.card,.project{padding:21px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">AHMED <span>ANAMI</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home" style="border:0">
+<div class="wrap">
+<div class="eyebrow">Cybersecurity Portfolio</div>
+<h1>Ahmed Anami<br><span style="color:var(--teal)">Abdullahi</span></h1>
+<p>Engineering graduate focused on cybersecurity, Linux system administration and structured security assessment. This portfolio presents documented coursework and hands-on technical exercises.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+<div class="meta"><span><b>Based in</b> Nigeria</span><span><b>Focus</b> Cybersecurity & Linux</span><span><b>Background</b> Metallurgical & Materials Engineering</span></div>
+</div>
+</section>
+
+<section id="about"><div class="wrap">
+<div class="section-kicker">01 / About</div><h2>Professional overview</h2>
+<p class="lead">I am a Metallurgical and Materials Engineering graduate developing practical capability in cybersecurity and Linux system administration. My work to date includes a structured internal security-audit exercise, risk identification, security-control reviews, compliance considerations and command-line administration in a Kali Linux virtual-machine environment.</p>
+<div class="grid">
+<div class="card"><h3>How I approach security</h3><p>Methodical problem-solving, careful documentation and an emphasis on understanding risk, protecting information and applying security principles responsibly.</p></div>
+<div class="card"><h3>Project experience</h3><p>Coursework and practical exercises are presented transparently as simulated or learning activities—not as paid client engagements or professional penetration tests.</p></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-kicker">02 / Featured work</div><h2>Cybersecurity projects</h2>
+<p class="lead">A selection of documented cybersecurity coursework and practical technical exercises.</p>
+<div class="project">
+<div class="project-top"><div><span class="tag">Featured project</span><span class="tag">Coursework · 2026</span><h3>Botium Toys — Internal Security Audit</h3><p style="color:var(--muted);margin:0">Simulated internal audit of a fictional retailer with an office, storefront, warehouse and growing international online operations.</p></div><div class="score">Risk score: 8/10</div></div>
+<div class="project-grid">
+<div><h4>Objective & approach</h4><ul><li>Reviewed the organisation's stated security practices and control checklist.</li><li>Considered asset visibility, internal data, payment-card information and personally identifiable information.</li><li>Organised the assessment around the NIST Cybersecurity Framework, with emphasis on Identify.</li><li>Considered PCI DSS and GDPR-related exposure based on payment processing and international activity.</li></ul></div>
+<div><h4>Key findings</h4><ul><li>Inadequate asset inventory and classification made it difficult to identify assets and data at risk.</li><li>Least-privilege access and separation of duties required improvement.</li><li>Encryption and a formal password-management system were identified as missing controls.</li><li>Gaps were identified around intrusion detection, disaster recovery, backups and legacy-system monitoring.</li></ul></div>
+<div><h4>Recommendations</h4><ul><li>Maintain an accurate inventory of hardware, software, data and system owners.</li><li>Apply role-based access, least privilege and regular access reviews.</li><li>Encrypt sensitive information and strengthen authentication and password practices.</li><li>Establish and test disaster-recovery plans and protected backups.</li><li>Improve monitoring and review applicable PCI DSS and GDPR obligations.</li></ul></div>
+<div><h4>Controls reviewed</h4><p>Administrative, technical and physical safeguards, including password policies, firewalls, antivirus, intrusion detection, encryption, password management, backups, CCTV, physical locks, fire alarms and sprinkler systems.</p><p><strong style="color:var(--text)">Outcome:</strong> A structured audit-style assessment prioritising asset visibility, access control, data protection, monitoring, recovery and compliance.</p></div>
+</div>
+</div>
+<div class="grid">
+<div class="card"><span class="tag">Practical exercises</span><h3>Linux & Kali Linux administration</h3><p>Hands-on practice in a Kali Linux virtual machine, including terminal navigation, file operations, account and group administration, permissions and package management.</p></div>
+<div class="card"><span class="tag">Virtualisation</span><h3>Kali Linux in VirtualBox</h3><p>Installed and ran Kali Linux in a VirtualBox virtual-machine environment on a Windows 11 computer.</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-kicker">03 / Technical capabilities</div><h2>Skills & knowledge areas</h2>
+<p class="lead">Skills and concepts reflected in the coursework and exercises documented in this portfolio.</p>
+<div class="skills">
+<span class="skill">Kali Linux</span><span class="skill">Linux command line</span><span class="skill">User administration</span><span class="skill">Group administration</span><span class="skill">Secondary groups</span><span class="skill">File permissions</span><span class="skill">Package management</span><span class="skill">VirtualBox</span><span class="skill">Security audit documentation</span><span class="skill">Risk assessment</span><span class="skill">Access control</span><span class="skill">Least privilege</span><span class="skill">NIST CSF concepts</span><span class="skill">PCI DSS awareness</span><span class="skill">GDPR awareness</span><span class="skill">Security controls review</span>
+</div>
+<div class="card" style="margin-top:24px"><h3>Tools & technologies</h3><p>Kali Linux · Linux terminal · VirtualBox · Windows 11</p><p>Tools such as Nmap, Wireshark and Burp Suite are intentionally not presented as completed project tools because their installation and practical use have not yet been confirmed.</p></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="section-kicker">04 / Background</div><h2>Education & industrial training</h2>
+<div class="timeline">
+<div class="timeline-item"><h3>Ahmadu Bello University, Zaria</h3><p>B.Eng. — Metallurgical and Materials Engineering</p></div>
+<div class="timeline-item"><h3>Integrated Data Services Limited (IDSL)</h3><p>Industrial Training (IT) · 2013</p><p>IDSL was a subsidiary of NNPC and is now NNPC Energy Services Limited (EnServ).</p></div>
+<div class="timeline-item"><h3>Emmanuel Foundation Education Center</h3><p>Secondary education · WAEC and NECO</p></div>
+<div class="timeline-item"><h3>Air Force Primary School</h3><p>Primary School Leaving Certificate</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="section-kicker">05 / Contact</div><h2>Let's connect</h2>
+<p class="lead">For professional enquiries, collaboration or opportunities related to IT and cybersecurity, you can reach me through the contact details below.</p>
+<div class="contact"><p><strong>Phone</strong><br><a href="tel:+2348164569128">08164569128</a> · <a href="tel:+2347057148919">07057148919</a></p><p><strong>Email</strong><br><a href="mailto:kheedanami@gmail.com">kheedanami@gmail.com</a><br><a href="mailto:kheedanami@yahoo.com">kheedanami@yahoo.com</a></p><p style="color:var(--muted);margin-bottom:0">References available upon request.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Ahmed Anami Abdullahi · Cybersecurity Portfolio</div></footer>
+</body></html>
